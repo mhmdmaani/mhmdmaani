@@ -1,74 +1,61 @@
-# Mohammad Naim Almani - Senior Full Stack Developer
+# Hi, I'm Mohammad Naim Almani 👋
 
+**Lead Full Stack Developer · AI voice agents · Web & mobile apps**
+
+I've been building web and mobile products for 10+ years, from courier platforms and trading systems to AI-powered apps. These days I focus on real-time AI voice agents, cross-platform mobile apps in Flutter and React Native, and fast, SEO-friendly websites on Next.js. Based between the UAE and Sweden.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-6f42c1)](https://portfolio-wheat-ten-65.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Mohammad%20Almani-blue)](https://linkedin.com/in/mohammadalmani)
-[![GitHub](https://img.shields.io/badge/GitHub-mhmdmaani-black)](https://github.com/mhmdmaani)
+[![X](https://img.shields.io/badge/X-@mhmdalmaani-black)](https://x.com/mhmdalmaani)
 [![Email](https://img.shields.io/badge/Email-mohammedmaani%40hotmail.com-informational)](mailto:mohammedmaani@hotmail.com)
 
-## About Me
+## What I'm building now
 
-I am a Senior Full Stack Developer with over 8 years of experience designing and implementing robust web and mobile applications. My expertise spans a wide range of technologies including front-end, back-end, and DevOps practices. I have a passion for delivering high-quality, scalable solutions while continuously striving to stay updated with the latest industry trends and technologies.
+- **AI voice agents:** phone calls bridged into a real-time WebRTC pipeline (speech-to-text → LLM → text-to-speech), running on mediasoup with PostgreSQL behind it.
+- **Mobile apps in Flutter:** including map-based location picking and booking flows.
+- **Business web apps:** CRM and invoicing tools, and marketing sites built on Next.js and deployed on Vercel.
 
-## Areas of Expertise
+## Tech stack
 
-### Front-End Development
-- **Languages & Frameworks:** React Native, React.js, Next.js, JavaScript, TypeScript, HTML, CSS, SCSS, Styled-components, Tailwind CSS, MUI
-- **UI/UX Tools:** Storybook, Recharts
-- **State Management & Communication:** Redux, React Query, Socket.io
+**Languages:** TypeScript, JavaScript, Dart, Python, Java
 
-### Back-End Development
-- **Languages & Frameworks:** Node.js, Java, TypeScript, Express.js, NestJS, PHP
-- **API Development:** RESTful API, GraphQL
-- **Database Management:** Prisma, TypeORM, MongoDB, PostgreSQL, Microservices Architecture
+**Frontend & mobile:** React, Next.js, React Native, Flutter, Vue.js, Redux, React Query, Tailwind CSS, Styled Components, MUI, Storybook
 
-### DevOps & Cloud
-- **CI/CD Pipelines:** GitHub Actions, Jenkins
-- **Containerization & Orchestration:** Docker, Kubernetes
-- **Cloud Platforms:** AWS, Azure, Google Cloud Platform (GCP)
-- **Infrastructure as Code:** Terraform
-- **App Deployment:** iOS App Store, Google Play
+**Backend:** Node.js, NestJS, Express, Spring Boot, Django, REST, GraphQL, Socket.io, Kafka, microservices
 
-### Testing & Quality Assurance
-- **Testing Frameworks:** Jest, Enzyme, React Testing Library, Mocha, SuperTest
+**AI & real-time:** OpenAI API, LLM pipelines, speech-to-text / text-to-speech, WebRTC, mediasoup
 
-### Additional Skills
-- Python, Swift, Agile Methodologies
+**Data:** PostgreSQL, MongoDB, Prisma, TypeORM
 
-## Core Competencies
-- Problem Solving: Expert in tackling complex technical challenges.
-- Technology Integration: Skilled at integrating diverse technologies seamlessly.
-- Leadership: Proven ability to lead and guide development teams.
-- Mentorship: Passionate about fostering talent in junior developers.
-- Architecture & Design: Experience designing scalable systems and solutions.
-- Code Quality: Committed to maintaining high standards in code quality.
+**Cloud & DevOps:** AWS (ECS, EC2, S3, Lambda), Azure, GCP, Vercel, Railway, Docker, Kubernetes, Terraform, GitHub Actions
 
-## Work Experience
+**Testing:** Jest, React Testing Library, Mocha, SuperTest
 
-### Lead Full Stack Developer | National Quick Courier UK (Remote)  
-*March 2024 - Present*  
-Developed a comprehensive courier booking platform using technologies like React Native, Next.js, and AWS.
+## Experience
 
-- **Tech Stack:** React Native, Next.js, Node.js, TypeScript, PostgreSQL, Vercel, AWS (S3, ECS, EC2)
-- Designed and implemented both front-end and back-end features.
-- Ensured high code quality through thorough testing and debugging.
-- Managed database design and optimized performance.
+**Freelance Full Stack & AI Developer** · 2025 – Present
+AI voice agents, Flutter and React Native apps, and web platforms for clients in the UAE and Sweden.
 
-### Lead Full Stack Engineer | Finstreet Limited, Abu Dhabi, UAE  
-*November 2022 - December 2023*  
-Led the development of a custom trading platform with real-time data and blockchain integration.
+**Lead Full Stack Developer · Avrioc, Abu Dhabi** · 2024 – 2025
+AI-powered applications in Avrioc's AI and Innovation department (Next.js, NestJS, React Native, Python, OpenAI API, AWS).
 
-- **Tech Stack:** Vue.js, React.js, Next.js, Node.js, Microservices, Socket.io, Azure, AWS
-- Spearheaded CI/CD automation with GitHub Actions.
-- Managed cloud infrastructure on Azure and AWS.
+**Freelance Developer · Amoaji, UAE** · 2024
+Mobile app for searching and booking boat excursions (React Native, NestJS, Prisma, PostgreSQL, Stripe).
 
-### Full Stack Developer | GOOZO, Sweden  
-*2015 - 2022*  
-Architected and developed several web and mobile applications, utilizing both serverless and containerized infrastructures.
+**Full Stack Developer · National Quick Courier, UK (Remote)** · 2024
+Courier booking platform for scheduling, tracking and managing deliveries (Next.js, Node.js, PostgreSQL, Prisma, Stripe, Vercel, AWS).
 
-- **Tech Stack:** React Native, Node.js, SpringBoot, AWS Serverless, Kubernetes, Terraform
+**Lead Full Stack Engineer · Finstreet, Abu Dhabi** · 2022 – 2023
+Custom trading platform with real-time data (Next.js, NestJS, Kafka, microservices, Socket.io, Azure, AWS). Led CI/CD with GitHub Actions.
+
+**Full Stack Developer · GOOZO, Sweden** · 2015 – 2022
+HR platform and several web and mobile apps on serverless and containerised infrastructure (React Native, Node.js, Spring Boot, AWS, Kubernetes, Terraform).
 
 ## Education
-- **Java Developer:** IT Hogskola University, Sweden (2020 - 2022)
-- **Computer Engineering:** Damascus University, Syria (2010 - 2015)
+
+- **Java Developer**, IT-Högskolan, Sweden (2020 – 2022)
+- **Computer Engineering**, Damascus University, Syria (2010 – 2015)
 
 ## Languages
-- Arabic (Native), English (Professional), Swedish (Professional)
+
+Arabic (native) · English (professional) · Swedish (professional)
